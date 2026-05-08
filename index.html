@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy Mother's Day</title>
+    <meta name="description" content="A beautiful tribute for Mother's Day" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <div id="app">
+      <div class="background">
+        <div class="overlay"></div>
+      </div>
+      
+      <!-- Hero Section -->
+      <section class="hero-section">
+        <div class="content">
+          <header class="glass-panel slide-in">
+            <h1 class="title">Happy Mother's Day</h1>
+            <p class="subtitle">Celebrating the most beautiful flower in our garden.</p>
+          </header>
+
+          <div class="cards-container">
+            <div class="glass-card fade-up delay-1">
+              <div class="card-icon">❤️</div>
+              <h2>Unconditional Love</h2>
+              <p>Thank you for your endless patience, your unwavering support, and the love you pour into everything you do.</p>
+            </div>
+            
+            <div class="glass-card fade-up delay-2">
+              <div class="card-icon">✨</div>
+              <h2>Guiding Light</h2>
+              <p>You have always been the beacon that guides us through the darkest times with grace and wisdom.</p>
+            </div>
+            
+            <div class="glass-card fade-up delay-3">
+              <div class="card-icon">🌹</div>
+              <h2>Endless Beauty</h2>
+              <p>Your spirit is as beautiful and vibrant as a rose in full bloom. Today is all about celebrating you.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Scroll Revealed Timeline -->
+      <section class="timeline-section">
+        <div class="content">
+          <h2 class="section-title scroll-reveal">A Journey of Love</h2>
+          <div class="timeline">
+            <div class="timeline-item scroll-reveal">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <h3>The Guiding Hand</h3>
+                <p>From the very first steps to the biggest leaps, your hand has always been there to catch, guide, and support.</p>
+              </div>
+            </div>
+            <div class="timeline-item scroll-reveal delay-1">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <h3>Endless Patience</h3>
+                <p>Through all the chaos and noise, your quiet patience has been a steady anchor.</p>
+              </div>
+            </div>
+            <div class="timeline-item scroll-reveal delay-2">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content glass-card">
+                <h3>A Lifetime of Support</h3>
+                <p>No dream is too big when you have a mother who believes in you unconditionally.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Memory Gallery -->
+      <section class="gallery-section">
+        <div class="content">
+          <h2 class="section-title scroll-reveal">Beautiful Memories</h2>
+          <div class="gallery-grid">
+            <div class="gallery-item scroll-reveal">
+              <img src="/mem1.png" alt="Memory 1" />
+              <div class="gallery-overlay"><span>Maternal Love</span></div>
+            </div>
+            <div class="gallery-item scroll-reveal delay-1">
+              <img src="/mem2.png" alt="Memory 2" />
+              <div class="gallery-overlay"><span>Purity</span></div>
+            </div>
+            <div class="gallery-item scroll-reveal delay-2">
+              <img src="/mem3.png" alt="Memory 3" />
+              <div class="gallery-overlay"><span>Warmth</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3D Letter Card Section -->
+      <section class="letter-section scroll-reveal">
+        <div class="content">
+          <button id="revealBtn" class="premium-button">Reveal Secret Message</button>
+          
+          <div id="secretMessageWrapper" class="hidden">
+            <div class="tilt-card-container" id="tiltCard">
+              <div class="glass-panel letter-card">
+                <p class="handwritten-poem">
+                  A mother's love is like a rose,<br>
+                  Whose beauty in the sunlight grows,<br>
+                  Through every season, come what may,<br>
+                  It blossoms brighter every day.<br><br>
+                  We love you more than words can say.
+                </p>
+                <div class="letter-signature">With all our love.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      <div class="particles" id="particles"></div>
+    </div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
